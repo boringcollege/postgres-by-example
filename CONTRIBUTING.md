@@ -13,13 +13,19 @@ Thank you for your interest in contributing! This project is a beginner-friendly
 
 ### Lesson Content
 
-- Keep the tone simple and beginner-friendly.
+- Keep the tone friendly and direct. Beginners should not get lost; experienced readers should not be talked down to.
 - Each lesson should include:
-  - Context: why/when to use the concept
-  - Key points (2-4 bullets)
-  - SQL example with brief walkthrough
-  - Tip and Try-it section where applicable
-- Ensure SQL examples run correctly with current stable PostgreSQL.
+  - **Intro paragraph(s)** — what this concept is for, when to reach for it, how it relates to nearby ones.
+  - **What you'll learn** — 3 to 5 bullet points stating the takeaways.
+  - **Runnable SQL example** — a single code block that exercises the concept end-to-end. Match the `.sql` file in `source/`.
+  - **Walkthrough prose** — 1 to 3 paragraphs explaining the key parts of the example and the reasoning behind them.
+  - **To run** — the `psql -f source/lesson.sql postgres` command and a sample of the expected output.
+  - **Common pitfalls** — bullet list of the bugs and surprises real users hit. This is where pro experience shows.
+  - **Tip** — one concise practical pointer most users do not know.
+  - **Try it** — one or two small variations the reader can type and observe.
+  - **Source / Next / Home** footer links.
+- Ensure SQL examples run correctly against current stable PostgreSQL (lessons target PG 17 unless stated).
+- When introducing a topic, note the minimum PostgreSQL version that supports it if it was introduced in the last few releases.
 
 ### Source Code
 
@@ -42,7 +48,7 @@ Thank you for your interest in contributing! This project is a beginner-friendly
 ## Repository Structure
 
 ```
-egpostgres/
+postgres-by-example/
 ├── README.md          # Table of contents and intro
 ├── CONTRIBUTING.md    # This file
 ├── LICENSE            # CC BY 4.0

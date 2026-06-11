@@ -1,11 +1,28 @@
--- Transactions: BEGIN, COMMIT, ROLLBACK
--- Run in one session; we simulate with a temp table so we don't change shared state
+-- Rolled back
 BEGIN;
 DROP TABLE IF EXISTS tx_demo;
 CREATE TABLE tx_demo (id integer PRIMARY KEY, val text);
 INSERT INTO tx_demo VALUES (1, 'a');
--- COMMIT;   -- makes changes permanent
-ROLLBACK;    -- discards changes since BEGIN
+ROLLBACK;
 
--- After ROLLBACK, tx_demo should not exist (or be empty if it existed before)
-SELECT COUNT(*) FROM pg_tables WHERE tablename = 'tx_demo';
+SELECT count(*) FROM pg_tables WHERE tablename = 'tx_demo';
+
+-- Committed
+BEGIN;
+CREATE TABLE tx_demo (id integer PRIMARY KEY, val text);
+INSERT INTO tx_demo VALUES (1, 'a'), (2, 'b');
+COMMIT;
+
+SELECT * FROM tx_demo ORDER BY id;
+
+-- Isolation level
+BEGIN ISOLATION LEVEL REPEATABLE READ;
+SELECT count(*) FROM tx_demo;
+COMMIT;
+
+-- Aborted transaction
+BEGIN;
+INSERT INTO tx_demo VALUES (1, 'duplicate');
+ROLLBACK;
+
+DROP TABLE tx_demo;

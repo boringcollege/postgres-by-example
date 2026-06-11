@@ -1,8 +1,20 @@
--- EXPLAIN shows the query plan (no index vs index)
--- Small table: planner may choose sequential scan anyway
-EXPLAIN (FORMAT TEXT) SELECT * FROM fruits WHERE name = 'banana';
+DROP INDEX IF EXISTS fruits_name_idx;
+EXPLAIN (FORMAT TEXT) SELECT * FROM fruits WHERE name = 'apricot';
 
--- Drop the index to see plan without it (then recreate if you want)
--- DROP INDEX IF EXISTS fruits_name_idx;
--- EXPLAIN SELECT * FROM fruits WHERE name = 'banana';
--- CREATE INDEX fruits_name_idx ON fruits (name);
+CREATE INDEX fruits_name_idx ON fruits (name);
+ANALYZE fruits;
+
+EXPLAIN (FORMAT TEXT) SELECT * FROM fruits WHERE name = 'apricot';
+
+-- Range query
+EXPLAIN (FORMAT TEXT) SELECT * FROM fruits WHERE id BETWEEN 2 AND 4;
+
+-- Index usage stats
+SELECT relname AS table_name,
+       indexrelname AS index_name,
+       idx_scan,
+       idx_tup_read
+FROM pg_stat_user_indexes
+WHERE schemaname = 'public'
+ORDER BY idx_scan DESC
+LIMIT 10;

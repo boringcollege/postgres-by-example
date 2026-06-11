@@ -1,11 +1,25 @@
--- HAVING filters groups (after aggregation)
-SELECT customer_id, COUNT(*) AS order_count, SUM(total) AS total_spent
+-- HAVING with one aggregate condition
+SELECT customer_id, count(*) AS order_count, sum(total) AS total_spent
 FROM orders_example
 GROUP BY customer_id
-HAVING COUNT(*) >= 1 AND SUM(total) > 30;
+HAVING sum(total) > 30
+ORDER BY customer_id;
 
--- Compare: WHERE filters rows before grouping
-SELECT customer_id, COUNT(*) AS order_count
+-- Multiple HAVING conditions
+SELECT customer_id, count(*) AS order_count, sum(total) AS total_spent
+FROM orders_example
+GROUP BY customer_id
+HAVING count(*) >= 1 AND sum(total) > 30;
+
+-- WHERE then HAVING
+SELECT customer_id, count(*) AS order_count
 FROM orders_example
 WHERE total > 20
-GROUP BY customer_id;
+GROUP BY customer_id
+HAVING count(*) >= 1;
+
+-- HAVING without an aggregate (same as WHERE; better as WHERE)
+SELECT customer_id
+FROM orders_example
+GROUP BY customer_id
+HAVING customer_id > 50;

@@ -1,7 +1,8 @@
--- COPY: bulk load and unload (server-side; needs file access or stdin/stdout)
--- Export fruits to stdout (you can redirect to a file)
--- In psql -f, COPY TO STDOUT goes to the terminal:
+-- Export to STDOUT in CSV
 COPY (SELECT id, name FROM fruits ORDER BY id) TO STDOUT WITH (FORMAT csv, HEADER true);
 
--- Import from a file (run from psql with a path the server can read, or use \copy for client-side)
--- \copy fruits FROM '/path/to/file.csv' WITH (FORMAT csv, HEADER true);
+-- Server-side import (commented; usually use \copy from psql)
+-- COPY fruits FROM '/srv/data/fruits.csv' WITH (FORMAT csv, HEADER true);
+
+-- Client-side import via psql meta-command:
+-- \copy fruits FROM '/Users/you/Desktop/fruits.csv' WITH (FORMAT csv, HEADER true)

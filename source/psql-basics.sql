@@ -1,6 +1,13 @@
--- List databases (meta-command: \l)
--- In the script we use the SQL equivalent:
-SELECT datname FROM pg_database WHERE datistemplate = false ORDER BY 1 LIMIT 5;
+-- List user databases. Equivalent to \l in interactive psql.
+SELECT datname
+FROM pg_database
+WHERE datistemplate = false
+ORDER BY datname
+LIMIT 5;
 
--- Current user and current database
-SELECT current_user, current_database();
+-- Identify the session: who am I, where am I, what's on my search_path?
+SELECT current_user, current_database(), current_schema();
+
+-- A few server settings worth knowing about
+SHOW timezone;
+SHOW server_encoding;

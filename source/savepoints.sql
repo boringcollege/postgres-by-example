@@ -1,13 +1,21 @@
--- Savepoints: partial rollback within a transaction
 BEGIN;
 DROP TABLE IF EXISTS sp_demo;
 CREATE TABLE sp_demo (id integer PRIMARY KEY);
+
 INSERT INTO sp_demo VALUES (1);
-SAVEPOINT one;
+SAVEPOINT after_one;
+
 INSERT INTO sp_demo VALUES (2);
-ROLLBACK TO SAVEPOINT one;  -- undo only the second insert
-SELECT * FROM sp_demo;
+SAVEPOINT after_two;
+
+INSERT INTO sp_demo VALUES (3);
+
+ROLLBACK TO SAVEPOINT after_two;
+
+SELECT * FROM sp_demo ORDER BY id;
+
+RELEASE SAVEPOINT after_one;
+
 COMMIT;
 
--- Cleanup
 DROP TABLE IF EXISTS sp_demo;

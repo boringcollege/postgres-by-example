@@ -1,12 +1,19 @@
--- Set operations: same number and compatible types of columns
 SELECT 1 AS n UNION SELECT 2 UNION SELECT 1;
--- UNION removes duplicates; UNION ALL keeps them
-SELECT 1 AS n UNION ALL SELECT 1;
+SELECT 1 AS n UNION ALL SELECT 1 UNION ALL SELECT 2;
 
-SELECT id FROM fruits WHERE id <= 2
+SELECT id FROM fruits WHERE id <= 3
 INTERSECT
 SELECT id FROM fruits WHERE id >= 2;
 
-SELECT id FROM fruits WHERE id <= 2
+SELECT id FROM fruits WHERE id <= 4
 EXCEPT
-SELECT id FROM fruits WHERE id >= 2;
+SELECT id FROM fruits WHERE id >= 3;
+
+(SELECT id FROM fruits WHERE id < 5)
+UNION
+(SELECT id FROM fruits WHERE id > 100);
+
+SELECT id AS n FROM fruits WHERE id < 3
+UNION
+SELECT id     FROM fruits WHERE id > 100
+ORDER BY n;

@@ -1,13 +1,35 @@
--- EXISTS: true if subquery returns at least one row
-SELECT id, name FROM fruits f
-WHERE EXISTS (SELECT 1 FROM orders_example o WHERE o.customer_id = 1)
-LIMIT 2;
+-- EXISTS
+SELECT c.id, c.name
+FROM customers_example c
+WHERE EXISTS (
+  SELECT 1 FROM orders_example o WHERE o.customer_id = c.id
+)
+ORDER BY c.id;
 
--- Derived table (subquery in FROM)
-SELECT sub.total_spent
+-- NOT EXISTS
+SELECT c.id, c.name
+FROM customers_example c
+WHERE NOT EXISTS (
+  SELECT 1 FROM orders_example o WHERE o.customer_id = c.id
+)
+ORDER BY c.id;
+
+-- Derived table
+SELECT sub.customer_id, sub.total_spent
 FROM (
-  SELECT customer_id, SUM(total) AS total_spent
+  SELECT customer_id, sum(total) AS total_spent
   FROM orders_example
   GROUP BY customer_id
-) sub
-WHERE sub.customer_id = 1;
+) AS sub
+WHERE sub.total_spent > 30
+ORDER BY sub.customer_id;
+
+-- Derived table joined back
+SELECT c.name, latest.total
+FROM customers_example c
+JOIN (
+  SELECT customer_id, max(total) AS total
+  FROM orders_example
+  GROUP BY customer_id
+) AS latest ON latest.customer_id = c.id
+ORDER BY c.id;

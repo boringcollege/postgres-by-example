@@ -1,0 +1,22 @@
+-- pg_dump and pg_restore are command-line tools, not SQL statements.
+-- This file documents the canonical invocations for reference.
+--
+-- From your shell:
+--
+--   pg_dump --dbname=postgres --format=plain  --file=backup.sql
+--   pg_dump --dbname=postgres --format=custom --file=backup.dump
+--
+--   pg_dump --schema-only --dbname=postgres --file=schema.sql
+--   pg_dump --data-only   --dbname=postgres --file=data.sql
+--
+--   pg_dump --table=fruits --table=orders_example --dbname=postgres --file=subset.sql
+--   pg_dump --schema=app --dbname=postgres --file=app_schema.dump --format=custom
+--
+--   pg_restore --dbname=postgres --jobs=4 --clean --if-exists backup.dump
+--   psql --dbname=postgres --file=backup.sql
+--
+--   pg_dumpall --file=cluster.sql               -- all databases plus roles
+--   pg_dumpall --globals-only --file=roles.sql  -- roles and tablespaces only
+
+-- A SQL-side sanity check: this file runs without doing anything.
+SELECT 'see comments above for pg_dump / pg_restore commands' AS note;

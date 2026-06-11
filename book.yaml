@@ -1,0 +1,64 @@
+title: Postgres by Example
+description: A hands-on introduction to PostgreSQL using short, annotated SQL examples. Each lesson is paired with a runnable .sql file and builds toward fluency in modeling, querying, indexing, transactions, and day-to-day operations.
+github: boringcollege/postgres-by-example
+authors:
+  - name: Dariush Abbasi
+    url: https://github.com/dariubs
+chapters:
+  - { file: chapters/01-first-query.md, title: First Query, free: true }
+  - { file: chapters/02-psql-basics.md, title: psql Basics, free: true }
+  - { file: chapters/03-select-basics.md, title: SELECT Basics }
+  - { file: chapters/04-where.md, title: WHERE }
+  - { file: chapters/05-order-by.md, title: ORDER BY }
+  - { file: chapters/06-select-from-table.md, title: SELECT from a Table }
+  - { file: chapters/07-limit-offset.md, title: LIMIT and OFFSET }
+  - { file: chapters/08-distinct.md, title: DISTINCT }
+  - { file: chapters/09-nulls.md, title: NULLs }
+  - { file: chapters/10-expressions.md, title: Expressions }
+  - { file: chapters/11-numeric-types.md, title: Numeric Types }
+  - { file: chapters/12-text-types.md, title: Text Types }
+  - { file: chapters/13-boolean-and-dates.md, title: Boolean and Dates }
+  - { file: chapters/14-uuid-jsonb.md, title: UUID and JSONB }
+  - { file: chapters/15-arrays-and-enum.md, title: Arrays and ENUM }
+  - { file: chapters/16-create-table.md, title: CREATE TABLE }
+  - { file: chapters/17-column-types-and-constraints.md, title: Column Types and Constraints }
+  - { file: chapters/18-alter-table-and-drop.md, title: ALTER TABLE and DROP }
+  - { file: chapters/19-primary-keys-and-unique.md, title: Primary Keys and UNIQUE }
+  - { file: chapters/20-foreign-keys.md, title: Foreign Keys and REFERENCES }
+  - { file: chapters/21-not-null-and-default.md, title: NOT NULL and DEFAULT }
+  - { file: chapters/22-identity-and-sequences.md, title: Identity Columns and Sequences }
+  - { file: chapters/23-schemas.md, title: Schemas and search_path }
+  - { file: chapters/24-insert.md, title: INSERT }
+  - { file: chapters/25-upsert.md, title: UPSERT (ON CONFLICT) }
+  - { file: chapters/26-update.md, title: UPDATE }
+  - { file: chapters/27-delete.md, title: DELETE }
+  - { file: chapters/28-returning.md, title: RETURNING }
+  - { file: chapters/29-inner-and-left-join.md, title: INNER and LEFT JOIN }
+  - { file: chapters/30-right-and-full-join.md, title: RIGHT and FULL JOIN }
+  - { file: chapters/31-self-join.md, title: Self-Join }
+  - { file: chapters/32-union-intersect-except.md, title: UNION, INTERSECT, EXCEPT }
+  - { file: chapters/33-count-sum-avg.md, title: COUNT, SUM, AVG }
+  - { file: chapters/34-group-by.md, title: GROUP BY }
+  - { file: chapters/35-having.md, title: HAVING }
+  - { file: chapters/36-scalar-and-in-subqueries.md, title: Scalar and IN Subqueries }
+  - { file: chapters/37-exists-and-derived-tables.md, title: EXISTS and Derived Tables }
+  - { file: chapters/38-cte.md, title: Common Table Expressions (WITH) }
+  - { file: chapters/39-window-functions.md, title: Window Functions }
+  - { file: chapters/40-string-and-numeric-functions.md, title: String and Numeric Functions }
+  - { file: chapters/41-date-functions-and-coalesce.md, title: Date Functions and COALESCE }
+  - { file: chapters/42-case.md, title: CASE }
+  - { file: chapters/43-create-index.md, title: CREATE INDEX }
+  - { file: chapters/44-when-to-index.md, title: When to Index }
+  - { file: chapters/45-explain.md, title: EXPLAIN and Query Plans }
+  - { file: chapters/46-begin-commit-rollback.md, title: BEGIN, COMMIT, ROLLBACK }
+  - { file: chapters/47-savepoints.md, title: Savepoints }
+  - { file: chapters/48-create-view.md, title: CREATE VIEW }
+  - { file: chapters/49-materialized-views.md, title: Materialized Views }
+  - { file: chapters/50-functions-and-plpgsql.md, title: Functions and PL/pgSQL }
+  - { file: chapters/51-triggers.md, title: Triggers }
+  - { file: chapters/52-full-text-search.md, title: Full-Text Search }
+  - { file: chapters/53-vacuum-and-analyze.md, title: VACUUM and ANALYZE }
+  - { file: chapters/54-pg-dump-and-restore.md, title: pg_dump and pg_restore }
+  - { file: chapters/55-roles-and-grant.md, title: Roles and GRANT }
+  - { file: chapters/56-psql-meta-commands.md, title: psql Meta-commands }
+  - { file: chapters/57-copy.md, title: COPY }

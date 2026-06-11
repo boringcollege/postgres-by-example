@@ -1,18 +1,40 @@
--- Roles: users and groups (in PostgreSQL, roles can be both)
--- List current user
-SELECT current_user;
+SELECT current_user, session_user;
 
--- Create a role (may need superuser; skip if you can't)
--- CREATE ROLE read_only LOGIN PASSWORD 'xxx';
+-- Role creation (uncomment if you have superuser)
+-- CREATE ROLE app_read NOLOGIN;
+-- CREATE ROLE alice LOGIN PASSWORD 'change-me' IN ROLE app_read;
+-- CREATE ROLE app_write NOLOGIN;
 
--- Grant usage on schema and SELECT on a table (example; adjust role/table)
--- GRANT USAGE ON SCHEMA public TO read_only;
--- GRANT SELECT ON fruits TO read_only;
+-- GRANT USAGE  ON SCHEMA public TO app_read;
+-- GRANT SELECT ON ALL TABLES IN SCHEMA public TO app_read;
+-- ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT ON TABLES TO app_read;
 
--- Revoke (example)
--- REVOKE SELECT ON fruits FROM read_only;
+-- GRANT app_read TO app_write;
+-- GRANT INSERT, UPDATE, DELETE ON fruits TO app_write;
+-- REVOKE INSERT ON fruits FROM app_write;
 
--- Show your own privileges (example table)
 SELECT grantee, privilege_type
 FROM information_schema.role_table_grants
 WHERE table_name = 'fruits' AND grantee = current_user;
+
+-- Row-level security demo
+DROP TABLE IF EXISTS tenant_docs;
+CREATE TABLE tenant_docs (
+  id       integer PRIMARY KEY,
+  tenant   text NOT NULL,
+  content  text NOT NULL
+);
+INSERT INTO tenant_docs VALUES (1, 'acme', 'hello'), (2, 'globex', 'world');
+
+ALTER TABLE tenant_docs ENABLE ROW LEVEL SECURITY;
+CREATE POLICY tenant_isolation ON tenant_docs
+  USING (tenant = current_setting('app.tenant', true));
+
+SET app.tenant TO 'acme';
+SELECT * FROM tenant_docs;
+
+SET app.tenant TO 'globex';
+SELECT * FROM tenant_docs;
+
+DROP POLICY IF EXISTS tenant_isolation ON tenant_docs;
+DROP TABLE IF EXISTS tenant_docs;
