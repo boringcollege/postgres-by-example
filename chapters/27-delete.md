@@ -78,6 +78,6 @@ DELETE 1
 
 Source: [delete.sql](../source/delete.sql)
 
-Next: [RETURNING](returning.md)
+Next: [RETURNING](28-returning.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

@@ -77,6 +77,6 @@ CREATE INDEX
 
 Source: [create-index.sql](../source/create-index.sql)
 
-Next: [When to Index](when-to-index.md)
+Next: [When to Index](44-when-to-index.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

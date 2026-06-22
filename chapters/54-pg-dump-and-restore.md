@@ -67,6 +67,6 @@ $ pg_restore --dbname=postgres --clean --if-exists --jobs=4 backup.dump
 
 Source: [pg-dump-and-restore.sql](../source/pg-dump-and-restore.sql)
 
-Next: [Roles and GRANT](roles-and-grant.md)
+Next: [Roles and GRANT](55-roles-and-grant.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

@@ -75,6 +75,6 @@ $ psql -f source/where.sql postgres
 
 Source: [where.sql](../source/where.sql)
 
-Next: [ORDER BY](order-by.md)
+Next: [ORDER BY](05-order-by.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

@@ -84,6 +84,6 @@ UPDATE 1
 
 Source: [update.sql](../source/update.sql)
 
-Next: [DELETE](delete.md)
+Next: [DELETE](27-delete.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

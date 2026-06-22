@@ -75,6 +75,6 @@ $ psql -f source/uuid-jsonb.sql postgres
 
 Source: [uuid-jsonb.sql](../source/uuid-jsonb.sql)
 
-Next: [Arrays and ENUM](arrays-and-enum.md)
+Next: [Arrays and ENUM](15-arrays-and-enum.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

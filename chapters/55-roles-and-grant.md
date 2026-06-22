@@ -95,6 +95,6 @@ $ psql -f source/roles-and-grant.sql postgres
 
 Source: [roles-and-grant.sql](../source/roles-and-grant.sql)
 
-Next: [psql Meta-commands](psql-meta-commands.md)
+Next: [psql Meta-commands](56-psql-meta-commands.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

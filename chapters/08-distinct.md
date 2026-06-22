@@ -59,6 +59,6 @@ $ psql -f source/distinct.sql postgres
 
 Source: [distinct.sql](../source/distinct.sql)
 
-Next: [NULLs](nulls.md)
+Next: [NULLs](09-nulls.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

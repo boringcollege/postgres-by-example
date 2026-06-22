@@ -85,6 +85,6 @@ INSERT 0 1
 
 Source: [upsert.sql](../source/upsert.sql)
 
-Next: [INNER and LEFT JOIN](inner-and-left-join.md)
+Next: [INNER and LEFT JOIN](29-inner-and-left-join.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

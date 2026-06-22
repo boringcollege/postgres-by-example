@@ -76,6 +76,6 @@ $ psql -f source/union-intersect-except.sql postgres
 
 Source: [union-intersect-except.sql](../source/union-intersect-except.sql)
 
-Next: [COUNT, SUM, AVG](count-sum-avg.md)
+Next: [COUNT, SUM, AVG](33-count-sum-avg.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

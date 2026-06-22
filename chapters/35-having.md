@@ -66,6 +66,6 @@ $ psql -f source/having.sql postgres
 
 Source: [having.sql](../source/having.sql)
 
-Next: [Scalar and IN Subqueries](scalar-and-in-subqueries.md)
+Next: [Scalar and IN Subqueries](36-scalar-and-in-subqueries.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

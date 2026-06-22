@@ -92,6 +92,6 @@ COMMIT
 
 Source: [begin-commit-rollback.sql](../source/begin-commit-rollback.sql)
 
-Next: [Savepoints](savepoints.md)
+Next: [Savepoints](47-savepoints.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

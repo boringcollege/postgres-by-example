@@ -68,6 +68,6 @@ $ psql -f source/numeric-types.sql postgres
 
 Source: [numeric-types.sql](../source/numeric-types.sql)
 
-Next: [Text Types](text-types.md)
+Next: [Text Types](12-text-types.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

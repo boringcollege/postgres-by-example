@@ -62,6 +62,6 @@ $ psql -f source/nulls.sql postgres
 
 Source: [nulls.sql](../source/nulls.sql)
 
-Next: [Expressions](expressions.md)
+Next: [Expressions](10-expressions.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

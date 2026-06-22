@@ -83,6 +83,6 @@ INSERT 0 3
 
 Source: [arrays-and-enum.sql](../source/arrays-and-enum.sql)
 
-Next: [Column Types and Constraints](column-types-and-constraints.md)
+Next: [Column Types and Constraints](17-column-types-and-constraints.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

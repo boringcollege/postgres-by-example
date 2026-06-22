@@ -94,6 +94,6 @@ $ psql -f source/inner-and-left-join.sql postgres
 
 Source: [inner-and-left-join.sql](../source/inner-and-left-join.sql)
 
-Next: [RIGHT and FULL JOIN](right-and-full-join.md)
+Next: [RIGHT and FULL JOIN](30-right-and-full-join.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

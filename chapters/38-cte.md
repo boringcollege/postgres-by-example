@@ -102,6 +102,6 @@ $ psql -f source/cte.sql postgres
 
 Source: [cte.sql](../source/cte.sql)
 
-Next: [Window Functions](window-functions.md)
+Next: [Window Functions](39-window-functions.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

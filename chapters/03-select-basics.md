@@ -70,6 +70,6 @@ $ psql -f source/select-basics.sql postgres
 
 Source: [select-basics.sql](../source/select-basics.sql)
 
-Next: [WHERE](where.md)
+Next: [WHERE](04-where.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

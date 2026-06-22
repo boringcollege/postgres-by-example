@@ -80,6 +80,6 @@ $ psql -f source/string-and-numeric-functions.sql postgres
 
 Source: [string-and-numeric-functions.sql](../source/string-and-numeric-functions.sql)
 
-Next: [Date Functions and COALESCE](date-functions-and-coalesce.md)
+Next: [Date Functions and COALESCE](41-date-functions-and-coalesce.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

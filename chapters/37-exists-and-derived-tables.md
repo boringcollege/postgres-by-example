@@ -80,6 +80,6 @@ $ psql -f source/exists-and-derived-tables.sql postgres
 
 Source: [exists-and-derived-tables.sql](../source/exists-and-derived-tables.sql)
 
-Next: [Common Table Expressions (WITH)](cte.md)
+Next: [Common Table Expressions (WITH)](38-cte.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

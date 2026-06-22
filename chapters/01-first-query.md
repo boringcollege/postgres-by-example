@@ -62,6 +62,6 @@ Your version string will vary. If you see output like above, everything is wired
 
 Source: [first-query.sql](../source/first-query.sql)
 
-Next: [psql Basics](psql-basics.md)
+Next: [psql Basics](02-psql-basics.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

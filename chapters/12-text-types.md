@@ -66,6 +66,6 @@ $ psql -f source/text-types.sql postgres
 
 Source: [text-types.sql](../source/text-types.sql)
 
-Next: [Boolean and Dates](boolean-and-dates.md)
+Next: [Boolean and Dates](13-boolean-and-dates.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

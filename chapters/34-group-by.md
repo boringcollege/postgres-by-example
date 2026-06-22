@@ -72,6 +72,6 @@ $ psql -f source/group-by.sql postgres
 
 Source: [group-by.sql](../source/group-by.sql)
 
-Next: [HAVING](having.md)
+Next: [HAVING](35-having.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

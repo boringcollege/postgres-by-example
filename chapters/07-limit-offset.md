@@ -57,6 +57,6 @@ $ psql -f source/limit-offset.sql postgres
 
 Source: [limit-offset.sql](../source/limit-offset.sql)
 
-Next: [DISTINCT](distinct.md)
+Next: [DISTINCT](08-distinct.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

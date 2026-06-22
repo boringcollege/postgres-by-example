@@ -78,6 +78,6 @@ ALTER TABLE
 
 Source: [alter-table-and-drop.sql](../source/alter-table-and-drop.sql)
 
-Next: [Primary Keys and Unique](primary-keys-and-unique.md)
+Next: [Primary Keys and Unique](19-primary-keys-and-unique.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

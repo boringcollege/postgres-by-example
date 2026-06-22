@@ -71,6 +71,6 @@ $ psql -f source/boolean-and-dates.sql postgres
 
 Source: [boolean-and-dates.sql](../source/boolean-and-dates.sql)
 
-Next: [UUID and JSONB](uuid-jsonb.md)
+Next: [UUID and JSONB](14-uuid-jsonb.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)
