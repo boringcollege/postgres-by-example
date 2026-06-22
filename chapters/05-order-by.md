@@ -79,6 +79,6 @@ $ psql -f source/order-by.sql postgres
 
 Source: [order-by.sql](../source/order-by.sql)
 
-Next: [CREATE TABLE](create-table.md)
+Next: [CREATE TABLE](16-create-table.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

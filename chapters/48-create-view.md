@@ -77,6 +77,6 @@ CREATE VIEW
 
 Source: [create-view.sql](../source/create-view.sql)
 
-Next: [Materialized Views](materialized-views.md)
+Next: [Materialized Views](49-materialized-views.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

@@ -82,6 +82,6 @@ INSERT 0 2
 
 Source: [schemas.sql](../source/schemas.sql)
 
-Next: [UPDATE](update.md)
+Next: [UPDATE](26-update.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

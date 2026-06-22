@@ -86,6 +86,6 @@ REFRESH MATERIALIZED VIEW
 
 Source: [materialized-views.sql](../source/materialized-views.sql)
 
-Next: [Functions and PL/pgSQL](functions-and-plpgsql.md)
+Next: [Functions and PL/pgSQL](50-functions-and-plpgsql.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

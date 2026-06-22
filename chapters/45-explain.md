@@ -83,6 +83,6 @@ $ psql -f source/explain.sql postgres
 
 Source: [explain.sql](../source/explain.sql)
 
-Next: [BEGIN, COMMIT, ROLLBACK](begin-commit-rollback.md)
+Next: [BEGIN, COMMIT, ROLLBACK](46-begin-commit-rollback.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

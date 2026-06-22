@@ -83,6 +83,6 @@ ANALYZE
 
 Source: [when-to-index.sql](../source/when-to-index.sql)
 
-Next: [EXPLAIN and Query Plans](explain.md)
+Next: [EXPLAIN and Query Plans](45-explain.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

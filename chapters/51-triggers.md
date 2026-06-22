@@ -132,6 +132,6 @@ DELETE 1
 
 Source: [triggers.sql](../source/triggers.sql)
 
-Next: [Full-Text Search](full-text-search.md)
+Next: [Full-Text Search](52-full-text-search.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

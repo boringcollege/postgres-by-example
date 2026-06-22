@@ -77,6 +77,6 @@ $ psql -f source/date-functions-and-coalesce.sql postgres
 
 Source: [date-functions-and-coalesce.sql](../source/date-functions-and-coalesce.sql)
 
-Next: [CASE](case.md)
+Next: [CASE](42-case.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

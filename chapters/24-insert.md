@@ -62,6 +62,6 @@ INSERT 0 3
 
 Source: [insert.sql](../source/insert.sql)
 
-Next: [SELECT from a Table](select-from-table.md)
+Next: [SELECT from a Table](06-select-from-table.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

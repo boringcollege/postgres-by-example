@@ -79,6 +79,6 @@ $ psql -f source/scalar-and-in-subqueries.sql postgres
 
 Source: [scalar-and-in-subqueries.sql](../source/scalar-and-in-subqueries.sql)
 
-Next: [EXISTS and Derived Tables](exists-and-derived-tables.md)
+Next: [EXISTS and Derived Tables](37-exists-and-derived-tables.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

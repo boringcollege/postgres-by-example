@@ -71,6 +71,6 @@ INSERT 0 1
 
 Source: [column-types-and-constraints.sql](../source/column-types-and-constraints.sql)
 
-Next: [ALTER TABLE and DROP](alter-table-and-drop.md)
+Next: [ALTER TABLE and DROP](18-alter-table-and-drop.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

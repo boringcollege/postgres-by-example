@@ -125,6 +125,6 @@ NOTICE:  ping 3
 
 Source: [functions-and-plpgsql.sql](../source/functions-and-plpgsql.sql)
 
-Next: [Triggers](triggers.md)
+Next: [Triggers](51-triggers.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

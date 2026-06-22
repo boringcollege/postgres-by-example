@@ -79,6 +79,6 @@ $ psql -f source/right-and-full-join.sql postgres
 
 Source: [right-and-full-join.sql](../source/right-and-full-join.sql)
 
-Next: [Self-Join](self-join.md)
+Next: [Self-Join](31-self-join.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

@@ -64,6 +64,6 @@ $ psql -f source/expressions.sql postgres
 
 Source: [expressions.sql](../source/expressions.sql)
 
-Next: [Numeric Types](numeric-types.md)
+Next: [Numeric Types](11-numeric-types.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

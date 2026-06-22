@@ -67,6 +67,6 @@ $ psql -f source/select-from-table.sql postgres
 
 Source: [select-from-table.sql](../source/select-from-table.sql)
 
-Next: [LIMIT and OFFSET](limit-offset.md)
+Next: [LIMIT and OFFSET](07-limit-offset.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

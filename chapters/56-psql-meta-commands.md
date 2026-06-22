@@ -93,6 +93,6 @@ $ psql -f source/psql-meta-commands.sql postgres
 
 Source: [psql-meta-commands.sql](../source/psql-meta-commands.sql)
 
-Next: [COPY](copy.md)
+Next: [COPY](57-copy.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

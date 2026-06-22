@@ -90,6 +90,6 @@ COMMIT
 
 Source: [savepoints.sql](../source/savepoints.sql)
 
-Next: [CREATE VIEW](create-view.md)
+Next: [CREATE VIEW](48-create-view.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

@@ -77,6 +77,6 @@ INSERT 0 2
 
 Source: [primary-keys-and-unique.sql](../source/primary-keys-and-unique.sql)
 
-Next: [Foreign Keys and REFERENCES](foreign-keys.md)
+Next: [Foreign Keys and REFERENCES](20-foreign-keys.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

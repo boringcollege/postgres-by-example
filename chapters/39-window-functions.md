@@ -92,6 +92,6 @@ $ psql -f source/window-functions.sql postgres
 
 Source: [window-functions.sql](../source/window-functions.sql)
 
-Next: [String and Numeric Functions](string-and-numeric-functions.md)
+Next: [String and Numeric Functions](40-string-and-numeric-functions.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

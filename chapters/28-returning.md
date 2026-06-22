@@ -86,6 +86,6 @@ CREATE TABLE
 
 Source: [returning.sql](../source/returning.sql)
 
-Next: [UPSERT (ON CONFLICT)](upsert.md)
+Next: [UPSERT (ON CONFLICT)](25-upsert.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

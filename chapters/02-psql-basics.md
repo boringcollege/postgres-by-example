@@ -81,6 +81,6 @@ $ psql -f source/psql-basics.sql postgres
 
 Source: [psql-basics.sql](../source/psql-basics.sql)
 
-Next: [SELECT Basics](select-basics.md)
+Next: [SELECT Basics](03-select-basics.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

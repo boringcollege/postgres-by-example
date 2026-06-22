@@ -54,7 +54,7 @@ In the join `FROM employees_example e LEFT JOIN employees_example m ON e.manager
 
 The `count(e.id)` (not `count(*)`) in the second query is the standard pattern: `count(*)` would count NULLs from unmatched rows, giving every leaf manager at least 1 direct report incorrectly. `count(e.id)` only counts non-NULL ids — actual reports.
 
-The recursive CTE at the end is a preview of the [CTE lesson](cte.md). `WITH RECURSIVE` lets you walk an arbitrary depth — the anchor row (Dave) is the starting point; the recursive step joins back to `chain` to climb one level at a time.
+The recursive CTE at the end is a preview of the [CTE lesson](38-cte.md). `WITH RECURSIVE` lets you walk an arbitrary depth — the anchor row (Dave) is the starting point; the recursive step joins back to `chain` to climb one level at a time.
 
 To run:
 
@@ -86,6 +86,6 @@ INSERT 0 5
 
 Source: [self-join.sql](../source/self-join.sql)
 
-Next: [UNION, INTERSECT, EXCEPT](union-intersect-except.md)
+Next: [UNION, INTERSECT, EXCEPT](32-union-intersect-except.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

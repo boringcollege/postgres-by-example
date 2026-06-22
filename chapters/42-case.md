@@ -90,6 +90,6 @@ $ psql -f source/case.sql postgres
 
 Source: [case.sql](../source/case.sql)
 
-Next: [CREATE INDEX](create-index.md)
+Next: [CREATE INDEX](43-create-index.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

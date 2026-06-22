@@ -75,6 +75,6 @@ $ psql -f source/count-sum-avg.sql postgres
 
 Source: [count-sum-avg.sql](../source/count-sum-avg.sql)
 
-Next: [GROUP BY](group-by.md)
+Next: [GROUP BY](34-group-by.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

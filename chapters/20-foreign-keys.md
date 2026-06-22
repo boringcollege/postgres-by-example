@@ -96,6 +96,6 @@ DELETE 1
 
 Source: [foreign-keys.sql](../source/foreign-keys.sql)
 
-Next: [NOT NULL and DEFAULT](not-null-and-default.md)
+Next: [NOT NULL and DEFAULT](21-not-null-and-default.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

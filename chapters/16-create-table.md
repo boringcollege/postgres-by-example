@@ -71,6 +71,6 @@ CREATE TABLE
 
 Source: [create-table.sql](../source/create-table.sql)
 
-Next: [INSERT](insert.md)
+Next: [INSERT](24-insert.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

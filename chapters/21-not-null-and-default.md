@@ -73,6 +73,6 @@ INSERT 0 1
 
 Source: [not-null-and-default.sql](../source/not-null-and-default.sql)
 
-Next: [Identity Columns and Sequences](identity-and-sequences.md)
+Next: [Identity Columns and Sequences](22-identity-and-sequences.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

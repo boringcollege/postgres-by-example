@@ -72,6 +72,6 @@ VACUUM
 
 Source: [vacuum-and-analyze.sql](../source/vacuum-and-analyze.sql)
 
-Next: [pg_dump and pg_restore](pg-dump-and-restore.md)
+Next: [pg_dump and pg_restore](54-pg-dump-and-restore.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)

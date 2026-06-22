@@ -79,6 +79,6 @@ INSERT 0 3
 
 Source: [identity-and-sequences.sql](../source/identity-and-sequences.sql)
 
-Next: [Schemas and search_path](schemas.md)
+Next: [Schemas and search_path](23-schemas.md)
 
 **Home:** [Postgres by Example](https://github.com/boringcollege/postgres-by-example)
