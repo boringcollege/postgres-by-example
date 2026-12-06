@@ -22,6 +22,8 @@ INSERT INTO comments_example (id, author_id, body) VALUES
   (2, 2, 'Reply'),
   (3, 1, 'Nice');
 UPDATE comments_example SET parent_id = 1 WHERE id = 2;
+-- Refused: author 99 does not exist
+-- INSERT INTO comments_example (id, author_id, body) VALUES (4, 99, 'orphan');
 
 -- Cascade deletion of Alice removes her comments
 DELETE FROM authors_example WHERE id = 1;
