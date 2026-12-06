@@ -36,7 +36,7 @@ Thank you for your interest in contributing! This project is a beginner-friendly
 ### Markdown Format
 
 - Use standard Markdown. Code blocks with `sql` or `bash` language tags.
-- Links to other lessons use relative paths: `(next-topic.md)` within `lessons/`, `(../source/script.sql)` for source files.
+- Links to other lessons use relative paths: `(next-topic.md)` within `chapters/`, `(../source/script.sql)` for source files.
 - The last lesson in each section links to the next; the final lesson links back: `[Table of Contents](../README.md)`.
 
 ### Running Examples
@@ -52,7 +52,7 @@ postgres-by-example/
 ├── README.md          # Table of contents and intro
 ├── CONTRIBUTING.md    # This file
 ├── LICENSE            # CC BY 4.0
-├── lessons/           # Lesson markdown files
+├── chapters/          # Lesson markdown files
 └── source/            # SQL example scripts
 ```
 
