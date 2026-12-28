@@ -1,5 +1,7 @@
 # Postgres by Example
 
+[简体中文](zh-CN/README.md)
+
 [PostgreSQL](https://www.postgresql.org/) is a free, open-source, ACID-compliant relational database. It is the database of choice for a large share of new applications because it is reliable, deeply featureful, standards-compliant, and friendly to extension. The official [documentation](https://www.postgresql.org/docs/) is excellent — keep it open as you work through these lessons.
 
 *Postgres by Example* is a hands-on introduction to PostgreSQL using annotated SQL examples. Each lesson is short enough to read in a few minutes and is paired with a runnable `.sql` file in [`source/`](source/). The lessons build on one another: by the end you will know how to model data, query it, index it, run transactions, write stored functions, and operate the database day-to-day. Start with the [first example](chapters/01-first-query.md) or browse the full list below.

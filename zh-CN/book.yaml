@@ -1,0 +1,64 @@
+title: PostgreSQL 实例教程
+description: 通过简短、带注释的 SQL 示例学习 PostgreSQL。每章配有可运行的脚本，循序渐进地介绍数据建模、查询、索引、事务和日常维护。
+github: boringcollege/postgres-by-example
+authors:
+  - name: Dariush Abbasi
+    url: https://github.com/dariubs
+chapters:
+  - { file: chapters/01-first-query.md, title: "第一条查询", free: true }
+  - { file: chapters/02-psql-basics.md, title: "psql 入门", free: true }
+  - { file: chapters/03-select-basics.md, title: "SELECT 基础" }
+  - { file: chapters/04-where.md, title: "用 WHERE 筛选行" }
+  - { file: chapters/05-order-by.md, title: "用 ORDER BY 排序" }
+  - { file: chapters/06-select-from-table.md, title: "用 SELECT 从表中查询" }
+  - { file: chapters/07-limit-offset.md, title: "用 LIMIT 和 OFFSET 分页" }
+  - { file: chapters/08-distinct.md, title: "用 DISTINCT 去重" }
+  - { file: chapters/09-nulls.md, title: "理解 NULL" }
+  - { file: chapters/10-expressions.md, title: "表达式" }
+  - { file: chapters/11-numeric-types.md, title: "数值类型" }
+  - { file: chapters/12-text-types.md, title: "文本类型" }
+  - { file: chapters/13-boolean-and-dates.md, title: "布尔值与日期时间" }
+  - { file: chapters/14-uuid-jsonb.md, title: "UUID 与 JSONB" }
+  - { file: chapters/15-arrays-and-enum.md, title: "数组与枚举类型" }
+  - { file: chapters/16-create-table.md, title: "用 CREATE TABLE 建表" }
+  - { file: chapters/17-column-types-and-constraints.md, title: "列类型与约束" }
+  - { file: chapters/18-alter-table-and-drop.md, title: "用 ALTER TABLE 修改表，用 DROP 删除对象" }
+  - { file: chapters/19-primary-keys-and-unique.md, title: "主键与唯一约束" }
+  - { file: chapters/20-foreign-keys.md, title: "外键与 REFERENCES" }
+  - { file: chapters/21-not-null-and-default.md, title: "非空约束与默认值" }
+  - { file: chapters/22-identity-and-sequences.md, title: "标识列与序列" }
+  - { file: chapters/23-schemas.md, title: "模式与 search_path" }
+  - { file: chapters/24-insert.md, title: "用 INSERT 插入数据" }
+  - { file: chapters/25-upsert.md, title: "处理插入冲突（UPSERT）" }
+  - { file: chapters/26-update.md, title: "用 UPDATE 更新数据" }
+  - { file: chapters/27-delete.md, title: "用 DELETE 删除数据" }
+  - { file: chapters/28-returning.md, title: "用 RETURNING 返回变更结果" }
+  - { file: chapters/29-inner-and-left-join.md, title: "内连接与左连接" }
+  - { file: chapters/30-right-and-full-join.md, title: "右连接与全外连接" }
+  - { file: chapters/31-self-join.md, title: "自连接" }
+  - { file: chapters/32-union-intersect-except.md, title: "集合运算（UNION、INTERSECT、EXCEPT）" }
+  - { file: chapters/33-count-sum-avg.md, title: "计数、求和与平均值" }
+  - { file: chapters/34-group-by.md, title: "用 GROUP BY 分组" }
+  - { file: chapters/35-having.md, title: "用 HAVING 筛选分组" }
+  - { file: chapters/36-scalar-and-in-subqueries.md, title: "标量子查询与 IN 子查询" }
+  - { file: chapters/37-exists-and-derived-tables.md, title: "EXISTS 与派生表" }
+  - { file: chapters/38-cte.md, title: "公用表表达式（WITH）" }
+  - { file: chapters/39-window-functions.md, title: "窗口函数" }
+  - { file: chapters/40-string-and-numeric-functions.md, title: "字符串函数与数值函数" }
+  - { file: chapters/41-date-functions-and-coalesce.md, title: "日期函数与 COALESCE" }
+  - { file: chapters/42-case.md, title: "CASE 条件表达式" }
+  - { file: chapters/43-create-index.md, title: "用 CREATE INDEX 创建索引" }
+  - { file: chapters/44-when-to-index.md, title: "何时该建索引" }
+  - { file: chapters/45-explain.md, title: "用 EXPLAIN 阅读执行计划" }
+  - { file: chapters/46-begin-commit-rollback.md, title: "事务的开始、提交与回滚" }
+  - { file: chapters/47-savepoints.md, title: "保存点" }
+  - { file: chapters/48-create-view.md, title: "用 CREATE VIEW 创建视图" }
+  - { file: chapters/49-materialized-views.md, title: "物化视图" }
+  - { file: chapters/50-functions-and-plpgsql.md, title: "函数与 PL/pgSQL" }
+  - { file: chapters/51-triggers.md, title: "触发器" }
+  - { file: chapters/52-full-text-search.md, title: "全文检索" }
+  - { file: chapters/53-vacuum-and-analyze.md, title: "用 VACUUM 和 ANALYZE 维护数据库" }
+  - { file: chapters/54-pg-dump-and-restore.md, title: "用 pg_dump 和 pg_restore 备份与恢复" }
+  - { file: chapters/55-roles-and-grant.md, title: "角色与授权" }
+  - { file: chapters/56-psql-meta-commands.md, title: "psql 元命令" }
+  - { file: chapters/57-copy.md, title: "用 COPY 批量导入与导出" }

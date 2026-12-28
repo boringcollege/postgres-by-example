@@ -1,0 +1,22 @@
+-- pg_dump 和 pg_restore 是命令行工具，不能当作 SQL 语句执行。
+-- 本文件列出常用命令供参考。
+--
+-- 在终端中按需执行以下命令。
+--
+--   pg_dump --dbname=postgres --format=plain  --file=backup.sql
+--   pg_dump --dbname=postgres --format=custom --file=backup.dump
+--
+--   pg_dump --schema-only --dbname=postgres --file=schema.sql
+--   pg_dump --data-only   --dbname=postgres --file=data.sql
+--
+--   pg_dump --table=fruits --table=orders_example --dbname=postgres --file=subset.sql
+--   pg_dump --schema=app --dbname=postgres --file=app_schema.dump --format=custom
+--
+--   pg_restore --dbname=postgres --jobs=4 --clean --if-exists backup.dump
+--   psql --dbname=postgres --file=backup.sql
+--
+--   pg_dumpall --file=cluster.sql               -- 全部数据库和角色
+--   pg_dumpall --globals-only --file=roles.sql  -- 只导出角色和表空间
+
+-- 用一条 SQL 验证脚本能运行，不执行备份或恢复。
+SELECT 'see comments above for pg_dump / pg_restore commands' AS note;
