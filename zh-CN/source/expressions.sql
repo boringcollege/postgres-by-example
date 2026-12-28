@@ -1,0 +1,18 @@
+-- 算术运算与字符串拼接
+SELECT 10 + 2 AS sum, 10 * 2 AS product, 10 / 4 AS int_div, 10 / 4.0 AS real_div;
+SELECT 'Hello ' || 'world' AS greeting;
+SELECT 'fruit_' || 1 AS labeled;
+
+-- 在表达式中调用函数
+SELECT upper(name), length(name), name || ' (#' || id || ')' AS label
+FROM fruits ORDER BY id LIMIT 3;
+
+-- 在 WHERE 中使用表达式
+SELECT * FROM fruits WHERE id * 2 > 4 ORDER BY id LIMIT 3;
+
+-- 在 ORDER BY 中使用表达式
+SELECT id, name FROM fruits ORDER BY length(name) DESC LIMIT 3;
+
+-- 类型转换
+SELECT '42'::integer AS to_int, 42::text AS to_text, '2024-01-15'::date AS to_date;
+SELECT CAST(3.7 AS integer) AS rounded_down;
